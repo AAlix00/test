@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.hed {
+  background: rgb(15, 31, 54);
+  padding: 110px 0;
+}
+
+.hed-content {
+  text-align: center;
+}
+
+.hed h1 {
+  color: rgb(255, 255, 255);
+  font-size: 44px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.hed p {
+  color: rgb(255, 255, 255, 0.55);
+  font-size: 14px;
+  max-width: 650px;
+  margin: 0 auto 22px;
+}
+
+.btn {
+
+  align-items: center;
+  background: rgb(124, 58, 237);
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 22px;
+  border-radius: 8px;
+
+}
+
+
+.btn-small {
+  padding: 10px 18px;
+  border-radius: 6px;
+  margin-top: 18px;
+}
+
+.services {
+  background: rgb(242, 243, 246);
+  padding: 70px 0 90px;
+}
+
+.services-grid {
+  display: flex;
+  align-items: flex-start;
+}
+
+.services-left {
+  flex: 1;
+  padding-top: 15px;
+}
+
+.services-left h2 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.services-left p {
+  color: rgb(93, 102, 115);
+  font-size: 14px;
+  margin-bottom: 12px;
+  max-width: 420px;
+}
+
+.services-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 10px;
+}
+
+.card {
+  background: rgb(255, 255, 255);
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: rgb(106, 115, 128);
+  font-size: 13px;
+}
+
+.card-accent {
+  border-left: 4px solid rgb(124, 58, 237);
+}
